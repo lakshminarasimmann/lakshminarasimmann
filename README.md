@@ -110,7 +110,7 @@ print(me.mission())
 - [x] Transformers & attention from scratch
 - [x] Building RAG pipelines with vector search
 - [x] Containerizing ML services with Docker
-- [ ] Agentic LLM systems & tool-use orchestration
+- [x] Agentic LLM systems & tool-use orchestration
 - [ ] MLOps at scale — model registries, drift detection, CI for models
 - [ ] Deep learning for physical-layer wireless systems
 - [ ] Publish a research paper 📄
