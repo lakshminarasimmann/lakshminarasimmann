@@ -8,7 +8,7 @@
 <div align="center">
 
 <!-- ░░ HERO BANNER ░░ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,35:1E1B4B,70:7C3AED,100:22D3EE&height=260&section=header&text=Lakshmi%20Narasimman&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=AI%2FML%20Engineer%20%20%E2%97%86%20%20LLM%20%26%20RAG%20Systems%20%20%E2%97%86%20%20Scalable%20Backends&descSize=17&descAlignY=63&animation=twinkling&stroke=22D3EE&strokeWidth=1" alt="Lakshmi Narasimman banner" />
+<img width="100%" src="./assets/banner.svg" alt="Lakshmi Narasimman — AI/ML Engineer" />
 
 <!-- ░░ TYPING TERMINAL ░░ -->
 <a href="https://lakshminarasimman.vercel.app/">
@@ -70,8 +70,6 @@ print(me.mission())
 
 </td>
 <td width="42%" valign="top" align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="0" height="0" alt="" />
 
 <h3>⚡ Quick Facts</h3>
 
@@ -362,14 +360,6 @@ flowchart TD
 </div>
 </details>
 
-<details>
-<summary><b>🏆 &nbsp;Trophy Cabinet</b> <i>(click to expand)</i></summary>
-<br/>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lakshminarasimmann&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
-</div>
-</details>
-
 <br/>
 
 <div align="center">
@@ -412,6 +402,6 @@ flowchart TD
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=4000&pause=1000&color=7C3AED&center=true&vCenter=true&width=520&lines=%22Build+systems+that+scale.+Write+code+that+matters.%22" alt="quote" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,40:7C3AED,75:1E1B4B,100:0D1117&height=140&section=footer&animation=twinkling" alt="footer" />
+<img width="100%" src="./assets/footer.svg" alt="footer" />
 
 </div>

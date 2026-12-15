@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/><stop offset="0.45" stop-color="#1E1B4B"/>
+      <stop offset="0.8" stop-color="#4C1D95"/><stop offset="1" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#C4B5FD"/><stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.55"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.45"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .s { fill:#E0E7FF; animation-name:tw; animation-iteration-count:infinite; animation-timing-function:ease-in-out; }
+    @keyframes tw { 0%,100% { opacity:.15 } 50% { opacity:1 } }
+    .name { font: 800 58px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing:1px; }
+    .sub  { font: 600 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill:#A5F3FC; letter-spacing:2px; }
+    .fade { animation: fade 1.4s ease-out both; }
+    .fade2 { animation: fade 1.4s .5s ease-out both; }
+    @keyframes fade { from { opacity:0; transform:translateY(12px) } to { opacity:1; transform:translateY(0) } }
+    .w1 { animation: drift 9s ease-in-out infinite alternate; }
+    .w2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform:translateX(0) } to { transform:translateX(-120px) } }
+  </style>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <ellipse cx="600" cy="120" rx="520" ry="140" fill="url(#glow)"/>
+  <g>
+    <circle class="s" cx="663" cy="38" r="1.6" style="animation-duration:3.45s;animation-delay:0.29s"/>
+    <circle class="s" cx="1097" cy="24" r="1.2" style="animation-duration:3.25s;animation-delay:3.64s"/>
+    <circle class="s" cx="439" cy="9" r="0.8" style="animation-duration:2.8s;animation-delay:0.28s"/>
+    <circle class="s" cx="185" cy="141" r="1.6" style="animation-duration:1.68s;animation-delay:2.26s"/>
+    <circle class="s" cx="457" cy="161" r="2" style="animation-duration:4.34s;animation-delay:2.31s"/>
+    <circle class="s" cx="812" cy="12" r="1" style="animation-duration:1.64s;animation-delay:3.43s"/>
+    <circle class="s" cx="593" cy="107" r="1" style="animation-duration:3.12s;animation-delay:2.28s"/>
+    <circle class="s" cx="1147" cy="208" r="1" style="animation-duration:1.81s;animation-delay:2.28s"/>
+    <circle class="s" cx="384" cy="95" r="0.8" style="animation-duration:3.14s;animation-delay:0.25s"/>
+    <circle class="s" cx="122" cy="158" r="1" style="animation-duration:2.99s;animation-delay:2.13s"/>
+    <circle class="s" cx="643" cy="119" r="2" style="animation-duration:4.27s;animation-delay:1.45s"/>
+    <circle class="s" cx="508" cy="203" r="1" style="animation-duration:3.6s;animation-delay:0.98s"/>
+    <circle class="s" cx="1176" cy="76" r="2" style="animation-duration:2.99s;animation-delay:1.37s"/>
+    <circle class="s" cx="919" cy="73" r="2" style="animation-duration:4.44s;animation-delay:0.47s"/>
+    <circle class="s" cx="856" cy="42" r="1.2" style="animation-duration:1.96s;animation-delay:1.96s"/>
+    <circle class="s" cx="80" cy="171" r="0.8" style="animation-duration:3.79s;animation-delay:2.29s"/>
+    <circle class="s" cx="642" cy="87" r="1.2" style="animation-duration:3.28s;animation-delay:2.32s"/>
+    <circle class="s" cx="934" cy="17" r="0.8" style="animation-duration:4.33s;animation-delay:1.9s"/>
+    <circle class="s" cx="133" cy="15" r="1.2" style="animation-duration:3.44s;animation-delay:3.97s"/>
+    <circle class="s" cx="912" cy="72" r="1.6" style="animation-duration:4.16s;animation-delay:1.39s"/>
+    <circle class="s" cx="945" cy="90" r="1" style="animation-duration:3.33s;animation-delay:1.97s"/>
+    <circle class="s" cx="446" cy="196" r="1.2" style="animation-duration:1.89s;animation-delay:0.99s"/>
+    <circle class="s" cx="800" cy="127" r="0.8" style="animation-duration:2.0s;animation-delay:1.61s"/>
+    <circle class="s" cx="569" cy="35" r="1.6" style="animation-duration:4.09s;animation-delay:1.11s"/>
+    <circle class="s" cx="850" cy="91" r="1.6" style="animation-duration:4.37s;animation-delay:0.6s"/>
+    <circle class="s" cx="360" cy="38" r="1" style="animation-duration:3.48s;animation-delay:0.05s"/>
+    <circle class="s" cx="373" cy="67" r="1.2" style="animation-duration:1.51s;animation-delay:1.68s"/>
+    <circle class="s" cx="756" cy="156" r="2" style="animation-duration:2.46s;animation-delay:0.5s"/>
+    <circle class="s" cx="1055" cy="158" r="0.8" style="animation-duration:2.87s;animation-delay:3.48s"/>
+    <circle class="s" cx="1145" cy="100" r="1.6" style="animation-duration:2.7s;animation-delay:0.41s"/>
+    <circle class="s" cx="820" cy="15" r="1" style="animation-duration:1.7s;animation-delay:0.84s"/>
+    <circle class="s" cx="332" cy="28" r="1.2" style="animation-duration:3.3s;animation-delay:0.41s"/>
+    <circle class="s" cx="1160" cy="38" r="2" style="animation-duration:1.8s;animation-delay:1.45s"/>
+    <circle class="s" cx="52" cy="18" r="1" style="animation-duration:3.34s;animation-delay:0.59s"/>
+    <circle class="s" cx="516" cy="88" r="2" style="animation-duration:2.59s;animation-delay:0.49s"/>
+    <circle class="s" cx="999" cy="119" r="1.6" style="animation-duration:2.95s;animation-delay:0.34s"/>
+    <circle class="s" cx="209" cy="191" r="1.2" style="animation-duration:3.72s;animation-delay:1.91s"/>
+    <circle class="s" cx="330" cy="132" r="0.8" style="animation-duration:2.12s;animation-delay:3.81s"/>
+    <circle class="s" cx="740" cy="37" r="2" style="animation-duration:4.24s;animation-delay:3.03s"/>
+    <circle class="s" cx="610" cy="164" r="0.8" style="animation-duration:3.59s;animation-delay:1.04s"/>
+    <circle class="s" cx="751" cy="42" r="1.2" style="animation-duration:3.82s;animation-delay:2.13s"/>
+    <circle class="s" cx="1029" cy="84" r="1" style="animation-duration:3.34s;animation-delay:3.15s"/>
+    <circle class="s" cx="399" cy="206" r="1" style="animation-duration:3.95s;animation-delay:2.96s"/>
+    <circle class="s" cx="464" cy="51" r="2" style="animation-duration:2.98s;animation-delay:2.92s"/>
+    <circle class="s" cx="57" cy="202" r="1.2" style="animation-duration:2.92s;animation-delay:0.77s"/>
+    <circle class="s" cx="705" cy="114" r="1.2" style="animation-duration:4.37s;animation-delay:1.46s"/>
+    <circle class="s" cx="451" cy="26" r="1" style="animation-duration:2.91s;animation-delay:1.35s"/>
+    <circle class="s" cx="988" cy="159" r="2" style="animation-duration:4.02s;animation-delay:1.92s"/>
+    <circle class="s" cx="704" cy="204" r="0.8" style="animation-duration:4.0s;animation-delay:0.48s"/>
+    <circle class="s" cx="795" cy="200" r="1" style="animation-duration:2.93s;animation-delay:0.71s"/>
+    <circle class="s" cx="680" cy="22" r="1.6" style="animation-duration:2.89s;animation-delay:2.97s"/>
+    <circle class="s" cx="173" cy="185" r="1" style="animation-duration:2.01s;animation-delay:0.51s"/>
+    <circle class="s" cx="309" cy="151" r="1.6" style="animation-duration:3.92s;animation-delay:0.58s"/>
+    <circle class="s" cx="971" cy="168" r="1.2" style="animation-duration:1.97s;animation-delay:2.19s"/>
+    <circle class="s" cx="43" cy="3" r="0.8" style="animation-duration:3.08s;animation-delay:3.73s"/>
+    <circle class="s" cx="888" cy="49" r="1" style="animation-duration:1.58s;animation-delay:0.85s"/>
+    <circle class="s" cx="1026" cy="61" r="2" style="animation-duration:2.48s;animation-delay:2.18s"/>
+    <circle class="s" cx="268" cy="15" r="1.2" style="animation-duration:4.19s;animation-delay:2.65s"/>
+    <circle class="s" cx="1058" cy="107" r="2" style="animation-duration:1.89s;animation-delay:0.61s"/>
+    <circle class="s" cx="1045" cy="4" r="1.6" style="animation-duration:3.83s;animation-delay:2.43s"/>
+    <circle class="s" cx="306" cy="44" r="1" style="animation-duration:2.92s;animation-delay:2.9s"/>
+    <circle class="s" cx="1139" cy="15" r="1.2" style="animation-duration:3.55s;animation-delay:2.12s"/>
+    <circle class="s" cx="988" cy="200" r="0.8" style="animation-duration:4.15s;animation-delay:0.23s"/>
+    <circle class="s" cx="391" cy="70" r="0.8" style="animation-duration:3.82s;animation-delay:2.03s"/>
+    <circle class="s" cx="1150" cy="7" r="0.8" style="animation-duration:2.83s;animation-delay:2.45s"/>
+    <circle class="s" cx="1035" cy="155" r="2" style="animation-duration:2.1s;animation-delay:1.11s"/>
+    <circle class="s" cx="1040" cy="136" r="1.6" style="animation-duration:3.02s;animation-delay:0.99s"/>
+    <circle class="s" cx="1071" cy="66" r="2" style="animation-duration:4.18s;animation-delay:0.81s"/>
+    <circle class="s" cx="916" cy="35" r="1.6" style="animation-duration:1.86s;animation-delay:1.77s"/>
+    <circle class="s" cx="148" cy="171" r="1" style="animation-duration:2.79s;animation-delay:0.85s"/>
+  </g>
+  <g class="fade">
+    <text x="600" y="128" text-anchor="middle" class="name" fill="url(#txt)">Lakshmi Narasimman</text>
+  </g>
+  <g class="fade2">
+    <text x="600" y="172" text-anchor="middle" class="sub">AI/ML ENGINEER  ◆  LLM &amp; RAG SYSTEMS  ◆  SCALABLE BACKENDS</text>
+  </g>
+  <path class="w1" fill="url(#wave)" d="M0 235 C150 205 300 265 450 235 S750 205 900 235 S1200 265 1350 235 V280 H0Z"/>
+  <path class="w2" fill="#0D1117" fill-opacity="0.85" d="M0 252 C160 232 320 272 480 252 S800 232 960 252 S1280 272 1440 252 V280 H0Z"/>
+</svg>
